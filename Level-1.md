@@ -8,15 +8,16 @@
 **Level Select Button**  
 ![Level Select Button](http://i.imgur.com/UhCyBbi.png)  
 ## Windows
-Score Assignment Window  
+**Score Assignment Window**  
 ![Imgur](http://i.imgur.com/Qr3G0AG.png)  
-Treasure Window  
+**Treasure Window**  
 ![Imgur](http://i.imgur.com/4FKQ4im.png)  
-Robot Window  
+**Robot Window**  
 ![Imgur](http://i.imgur.com/xxXhN1E.png)  
-Timer Window  
+**Timer Window**  
 ![Imgur](http://i.imgur.com/TIpfWN9.png)  
-Sort-by Window  
+**Level Select Window**  
+**Sort-by Window**  
 ![Imgur](http://i.imgur.com/58rkYdD.png)  
 ## Treasures
 **Square Treasure**  
