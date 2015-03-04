@@ -8,32 +8,34 @@
 **Level Select Button**  
 ![Level Select Button](http://i.imgur.com/UhCyBbi.png)  
 ## Windows
-Treasure Window
-
-Robot Window
-
-Timer Window
-
-Sort-by Window
-
+Score Assignment Window  
+![Imgur](http://i.imgur.com/Qr3G0AG.png)  
+Treasure Window  
+![Imgur](http://i.imgur.com/4FKQ4im.png)  
+Robot Window  
+![Imgur](http://i.imgur.com/xxXhN1E.png)  
+Timer Window  
+![Imgur](http://i.imgur.com/TIpfWN9.png)  
+Sort-by Window  
+![Imgur](http://i.imgur.com/58rkYdD.png)  
 ## Treasures
 **Square Treasure**  
 ![Square Treasure](http://i.imgur.com/KYohnyz.png?2)  
 `Shape = Square`  
 `Colour = Blue`  
-`Score = 50` 
+`Score = ` 
  
 **Circle Treasure**  
 ![Circle Treasure](http://i.imgur.com/JV5V3kv.png)  
 `Shape = Circle`  
 `Colour = Yellow`  
-`Score = 75`  
+`Score = `  
 
 **Triangle Treasure**  
 ![Triangle Treasure](http://i.imgur.com/IXNEK6h.png)   
 `Shape = Triangle`  
-`Colour = Gree`  
-`Score = 100`
+`Colour = Green`  
+`Score = `
 
 ## Robot
 ![Robot](http://i.imgur.com/MTQ9May.png)
