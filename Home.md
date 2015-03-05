@@ -1,2 +1,2 @@
-### Welcome to the Project-Three wiki!
+### Welcome to the A2 Project Three wiki!
 
