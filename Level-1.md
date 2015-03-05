@@ -1,5 +1,6 @@
 # Level 1  
-(Description of Level 1's goal)
+Level 1 allows you to place a robot and different types of treasures and a score for each type. The robot will collect the closest treasure and gather as many as possible within a given time. The program will then sort and display the treasures by either ascending or descending order of scores.
+
 ## Buttons
 **Start Button**  
 ![Start Button](http://i.imgur.com/QqlYsjN.png)  
