@@ -4,7 +4,7 @@ Level 1 allows you to place a robot and different types of treasures and a score
 ## Buttons
 **Start Button**  
 ![Start Button](http://i.imgur.com/QqlYsjN.png)  
-The Start Button will start the program by bringing up the [Score Assignment Window.](https://github.com/HolmesSquad/Project-Three/wiki/Level-1#windows)  
+The Start Button will start the program by bringing up the Score Assignment Window.   
 
 **Pause Button**  
 ![Pause Button](http://i.imgur.com/9NFg1K5.png)  
