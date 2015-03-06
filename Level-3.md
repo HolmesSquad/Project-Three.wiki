@@ -3,25 +3,48 @@
 ## Buttons
 **Start Button**  
 ![Start Button](http://i.imgur.com/QqlYsjN.png)  
+The Start Button will start the program by bringing up the Score Assignment Window.   
+
 **Pause Button**  
 ![Pause Button](http://i.imgur.com/9NFg1K5.png)  
+The Pause Button will stop the timer and robot until the pause button is pressed again.  
+
 **Level Select Button**  
 ![Level Select Button](http://i.imgur.com/UhCyBbi.png)  
+The Level Select Button opens the Level Select Window.   
+ 
 ## Windows
 **Score Assignment Window**  
 ![Imgur](http://i.imgur.com/Qr3G0AG.png)  
+The Score Assignment Window allows you to assign a score each type a treasure, these scores are how the program sorts the treasure once the robot has finished collecting them or time runs out.  
+
 **Treasure Window**  
 ![Imgur](http://i.imgur.com/4FKQ4im.png)  
+The Treasure Window allows you to select how many treasures you wish to place, the minimum is 2 and the maximum is 15 on Level 1.  
+
 **Robot Window**  
 ![Imgur](http://i.imgur.com/xxXhN1E.png)  
+The Robot Window allows you to enter how many robots you'd like to place, on Level 1 the maximum is 2.  
+
 **Timer Window**  
 ![Imgur](http://i.imgur.com/TIpfWN9.png)  
+The Timer Window allows you to enter a time limit for the robot to collect the treasure, a value must be entered here. If the robot doesn't collect any treasure then the program will not sort or complete.  
+
+**Level Select Window**  
+The Level Select Window lets you decide what level you wish to go to from each level.  
+
 **Sort-by Window**  
 ![Imgur](http://i.imgur.com/58rkYdD.png)  
+The sort by window allows you to decide whether to tell the program to sort the treasures by ascending or descending.  
+ 
 **Wishlist Window**  
 ![Imgur](http://i.imgur.com/xZ6JTPb.png)  
-**Traps Window**   
-## Treasures
+
+**Traps Window**  
+
+ 
+## Treasures  
+Treasures are what the robot collects, each has a different colour and shape, the score is defined in the Score Assignment Window.  
 **Square Treasure**  
 ![Square Treasure](http://i.imgur.com/KYohnyz.png?2)  
 `Shape = Square`  
@@ -41,6 +64,7 @@
 `Score = `
 
 ## Robot
-![Robot](http://i.imgur.com/MTQ9May.png)
+![Robot](http://i.imgur.com/MTQ9May.png)  
+The robot collects the closest treasure and will continue to collect the treasure until it has it all or until time runs out.  
 
 ## Traps
