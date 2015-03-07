@@ -1,5 +1,5 @@
 ## Level 2
-(Description of Level 2's goal)
+Level 2 also allows you to place a robot and different types of treasures and a score for each type. However, it will also provide you with a wishlist which will allow you to choose how many of each type of treasure you want the robot to collect. The robot will collect the closest treasure and gather as many of the treasures you said in the wishlist as possible within a given time. If the robot gets the required amount of one type of treasure, it will not collect more of said treasure. If the robot/s have found the required amount of treasures, the program will then sort and display the treasures by either ascending or descending order of the treasure scores.
 ## Buttons
 **Start Button**  
 ![Start Button](http://i.imgur.com/QqlYsjN.png)  
