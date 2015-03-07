@@ -39,7 +39,7 @@ The sort by window allows you to decide whether to tell the program to sort the 
  
 **Wishlist Window**  
 ![Imgur](http://i.imgur.com/xZ6JTPb.png)  
-This is the wishlist. This is asking you how much of each treasure you want the robot to collect. The first box under Quantity is asking you how much square type treasures you want the robot to collect, the second is asking you how much triangle treasures you want the robot to collect and finally, the last box is asking you how much circle treasures you want the robot to collect. Please make sure to enter the right amount and not a wrong value. E.g. if you have place 5 square treasures but want it to collect 7, it will get an error.
+This is the wishlist. This is asking you how much of each treasure you want the robot to collect. The first box under Quantity is asking you how much square type treasures you want the robot to collect, the second is asking you how much triangle treasures you want the robot to collect and finally, the third box is asking you how much circle treasures you want the robot to collect. Please make sure to enter the right amount and not a wrong value. E.g. if you have place 5 square treasures but want it to collect 7, it will get an error.
 
 ## Treasures  
 Treasures are what the robot collects, each has a different colour and shape, the score is defined in the Score Assignment Window.  
