@@ -68,3 +68,4 @@ Treasures are what the robot collects, each has a different colour and shape, th
 The robot collects the closest treasure and will continue to collect the treasure until it has it all or until time runs out.  
 
 ## Traps
+A trap is a red box that will randomly generate depending on what you, the user have stated.
