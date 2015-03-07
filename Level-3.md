@@ -1,5 +1,5 @@
 ## Level 3
-(Description of Level 3's goal)
+Level 3 also allows you to place a robot and different types of treasures and a score for each type. However, it will also provide you with a wishlist which will allow you to choose how many of each type of treasure you want the robot to collect and will also allow you to enter how many traps you want to generate in the game. The robot will collect the closest treasure and gather as many of the treasures you said in the wishlist as possible within a given time. If the robot gets the required amount of one type of treasure, it will not collect more of said treasure. If a robot goes onto a trap, the robots previous treasure is removed from its treasures collected score and it loses the score that said treasure gave the robot. If the robot/s has/have found the required amount of treasures, the program will then sort and display the treasures by either ascending or descending order of the treasure scores.
 ## Buttons
 **Start Button**  
 ![Start Button](http://i.imgur.com/QqlYsjN.png)  
