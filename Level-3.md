@@ -40,9 +40,7 @@ The sort by window allows you to decide whether to tell the program to sort the 
 **Wishlist Window**  
 ![Imgur](http://i.imgur.com/xZ6JTPb.png)  
 
-**Traps Window**  
 
- 
 ## Treasures  
 Treasures are what the robot collects, each has a different colour and shape, the score is defined in the Score Assignment Window.  
 **Square Treasure**  
