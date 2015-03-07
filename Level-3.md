@@ -38,7 +38,7 @@ The Level Select Window lets you decide what level you wish to go to from each l
 The sort by window allows you to decide whether to tell the program to sort the treasures by ascending or descending.  
  
 **Wishlist Window**  
-![Imgur](http://i.imgur.com/xZ6JTPb.png)  
+![Imgur](http://i.imgur.com/SWcjBH1.png?1)  
 This is the wishlist. This is asking you how much of each treasure you want the robot to collect. The first box under Quantity is asking you how much square type treasures you want the robot to collect, the second is asking you how much triangle treasures you want the robot to collect and finally, the third box is asking you how much circle treasures you want the robot to collect. Please make sure to enter the right amount and not a wrong value. E.g. if you have place 5 square treasures but want it to collect 7, it will get an error.
 
 ## Treasures  
